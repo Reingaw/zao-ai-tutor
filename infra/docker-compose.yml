@@ -1,0 +1,11 @@
+version: "3.8"
+services:
+  api:
+    build: ../backend/dockerfile
+    ports:
+      - "8080:8080"
+    volumes:
+      - ../backend:/usr/src/app
+    env_file:
+      - .env
+    command: npm run dev

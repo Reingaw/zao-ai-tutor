@@ -1,0 +1,7 @@
+{
+  "name": "frontend",
+  "displayName": "frontend",
+  "plugins": [
+    "expo-speech-recognition"
+  ]
+}
